@@ -1,0 +1,12 @@
+# Modules 01-02 (OpenAI Agents SDK). Module 03 (AutoGen) has its own 03-AUTOGEN/requirements.txt:
+# its openai>=2.44 requirement conflicts with openai-agents==0.2.2 (openai<2). Use a separate venv.
+# Module 04 (LangGraph) also has its own 04-LANGGRAPH/requirements.txt and venv (langchain-openai needs openai>=2.45).
+# Module 05 (CrewAI) also has its own 05-CREWAI/requirements.txt and venv (crewai needs openai>=2.30,<3; Python 3.12-3.13).
+openai-agents==0.2.2
+python-dotenv
+requests
+typing-extensions
+pydantic
+jupyterlab
+# Module 06 (MCP): Gradio MCP server. Resolves with openai-agents==0.2.2 (mcp 1.30.0, openai 1.109.1).
+gradio[mcp]==6.33.0

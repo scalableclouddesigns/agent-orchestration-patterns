@@ -1,0 +1,17 @@
+# Module 05 (CrewAI) needs its own virtual environment and Python 3.12 or 3.13:
+# crewai requires Python <3.14, and the pinned numpy, scikit-learn and xgboost releases require >=3.12.
+# crewai 1.15.52 requires openai>=2.30,<3 and pydantic<2.13, which conflicts with
+# openai-agents==0.2.2 (Modules 01-02, openai<2). Modules 03 and 04 also use separate venvs.
+#
+# Versions pinned to the releases current on 11 December 2026.
+# The course installed crewai 0.118.0 and langchain_openai; CrewAI 1.x uses its own LLM class,
+# so langchain-openai is no longer needed.
+crewai==1.15.52
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+xgboost==3.4.1
+matplotlib==3.11.2
+seaborn==0.13.2
+python-dotenv
+jupyterlab

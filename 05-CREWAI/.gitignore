@@ -1,0 +1,5 @@
+# The course dataset is not redistributed in this repo
+DATA/*.csv
+# Run logs written by the crews (output_log_file)
+**/crew_log.txt
+**/logs.txt

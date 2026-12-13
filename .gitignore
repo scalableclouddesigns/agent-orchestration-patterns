@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local session databases
+*.db
+*.sqlite

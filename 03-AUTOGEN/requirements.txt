@@ -1,0 +1,11 @@
+# Module 03 (AutoGen) needs its own virtual environment.
+# ag2[openai] 0.14.0 requires openai>=2.44, which conflicts with openai-agents==0.2.2
+# (Modules 01-02, openai<2) in the root requirements.txt.
+#
+# ag2 0.14.0 is the last release that ships the legacy `autogen` package
+# (ConversableAgent, UserProxyAgent, GroupChat) used in these lessons.
+# ag2 1.x renamed the import to `ag2`, and `pyautogen` now installs Microsoft's
+# autogen-agentchat, which has a different API.
+ag2[openai,gemini,anthropic]==0.14.0
+python-dotenv
+jupyterlab

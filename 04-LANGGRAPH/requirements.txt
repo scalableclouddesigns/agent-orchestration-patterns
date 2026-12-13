@@ -1,0 +1,18 @@
+# Module 04 (LangGraph) needs its own virtual environment and Python 3.11+.
+# langchain-openai 1.8.8 requires openai>=2.45 (pip resolves openai 3.x), which conflicts with
+# openai-agents==0.2.2 (Modules 01-02, openai<2) and ag2==0.14.0 (Module 03, openai<3).
+#
+# Versions pinned to the releases current on 10 December 2026.
+# langchain-community is being sunset and TavilySearchResults is deprecated in favour of
+# langchain-tavily; both are kept because the course code uses them.
+langgraph==1.3.1
+langchain==1.5.3
+langchain-core==1.9.3
+langchain-openai==1.8.8
+langchain-community==0.4.2
+tavily-python==0.8.5
+# Amadeus Self-Service APIs were shut down on 17 July 2026; lesson 11 falls back to mock tools.
+amadeus==12.0.0
+gradio==6.33.0
+python-dotenv
+jupyterlab
